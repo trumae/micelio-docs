@@ -1,46 +1,47 @@
-# Micélio — Documentação
+# Micélio — Documentation
 
-Este repositório reúne a documentação pública do jogo **Micélio**
-(pacote Android `net.micelio.game`), um jogo de estratégia para um jogador.
+This repository holds the public documentation for the game **Micélio**
+(Android package `net.micelio.game`), a single-player strategy game.
 
-Os documentos aqui publicados são servidos em endereços estáveis, para poderem
-ser referenciados em lojas de aplicativos (por exemplo, Google Play) e dentro do
-próprio jogo.
+The documents published here are served at stable addresses, so they can be
+referenced from app stores (for example, Google Play) and from within the game
+itself.
 
-## Sobre o jogo
+## About the game
 
-- **Nome:** Micélio
-- **Pacote:** `net.micelio.game`
-- **Gênero:** estratégia, single-player
-- **Plataforma:** Android
-- **Modelo:** gratuito, com anúncios (Google AdMob: banner e vídeo recompensado opcional)
-- **Dados:** sem contas, sem login, sem servidor próprio; saves e configurações ficam apenas no aparelho
-- **Idiomas da documentação:** inglês e português (Brasil)
+- **Name:** Micélio
+- **Package:** `net.micelio.game`
+- **Genre:** strategy, single-player
+- **Platform:** Android
+- **Model:** free, ad-supported (Google AdMob: banner and optional rewarded video)
+- **Data:** no accounts, no login, no server of its own; saves and settings stay on the device only
+- **Documentation languages:** English and Portuguese (Brazil)
 
-## Documentos
+## Documents
 
-| Documento | Idioma | Descrição |
-|-----------|--------|-----------|
-| [PRIVACY.md](PRIVACY.md) | English | Privacy Policy — o que o jogo coleta (nada próprio), uso do AdMob, consentimento no EEE/Reino Unido/Suíça (UMP), crianças e permissões. |
-| [PRIVACY.pt-BR.md](PRIVACY.pt-BR.md) | Português (Brasil) | Política de Privacidade — tradução do documento acima. |
+| Document | Language | Description |
+|----------|----------|-------------|
+| [PRIVACY.md](PRIVACY.md) | English | Privacy Policy — what the game collects (nothing of its own), AdMob usage, consent in the EEA/UK/Switzerland (UMP), children and permissions. |
+| [PRIVACY.pt-BR.md](PRIVACY.pt-BR.md) | Português (Brasil) | Política de Privacidade — Portuguese translation of the document above. |
 
-### Resumo da política de privacidade
+### Privacy policy summary
 
-- Nenhum dado pessoal é coletado, armazenado ou transmitido pelo jogo.
-- Não há SDK de analytics nem relatório de falhas.
-- Anúncios são servidos pelo Google AdMob, que pode processar dados do aparelho
-  (Advertising ID, IP, modelo, versão do SO); o desenvolvedor recebe apenas
-  relatórios agregados e anônimos de receita.
-- Em regiões que exigem, o consentimento é pedido via Google User Messaging Platform.
-- Não é direcionado a menores de 13 anos.
-- Permissões: `INTERNET`, `ACCESS_NETWORK_STATE` e `com.google.android.gms.permission.AD_ID`.
-- O jogo funciona totalmente offline.
+- The game does not collect, store or transmit any personal data.
+- There is no analytics SDK and no crash reporting.
+- Ads are served by Google AdMob, which may process device data (Advertising ID,
+  IP address, device model, OS version); the developer only receives aggregate,
+  anonymous earnings reports.
+- Where required, consent is requested through Google's User Messaging Platform.
+- Not directed at children under 13.
+- Permissions: `INTERNET`, `ACCESS_NETWORK_STATE` and
+  `com.google.android.gms.permission.AD_ID`.
+- The game is fully playable offline.
 
-## Convenções
+## Conventions
 
-- Cada documento tem uma versão em inglês (`NOME.md`) e outra em português
-  (`NOME.pt-BR.md`); mantenha as duas sincronizadas ao editar.
-- A data de "última atualização" fica no topo de cada documento e deve ser
-  atualizada a cada mudança.
-- Pendência: substituir `CONTACT_EMAIL_HERE` pelo e-mail de contato real
-  em `PRIVACY.md` (e o equivalente em `PRIVACY.pt-BR.md`).
+- Each document has an English version (`NAME.md`) and a Portuguese version
+  (`NAME.pt-BR.md`); keep both in sync when editing.
+- The "last updated" date sits at the top of each document and must be updated
+  on every change.
+- To do: replace `CONTACT_EMAIL_HERE` with the real contact e-mail in
+  `PRIVACY.md` (and its equivalent in `PRIVACY.pt-BR.md`).
