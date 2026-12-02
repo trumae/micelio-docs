@@ -24,6 +24,9 @@ itself.
 | [PRIVACY.md](PRIVACY.md) | English | Privacy Policy — what the game collects (nothing of its own), AdMob usage, consent in the EEA/UK/Switzerland (UMP), children and permissions. |
 | [PRIVACY.pt-BR.md](PRIVACY.pt-BR.md) | Português (Brasil) | Política de Privacidade — Portuguese translation of the document above. |
 | [PRIVACY.es.md](PRIVACY.es.md) | Español | Política de Privacidad — Spanish translation of the document above. |
+| [TERMS.md](TERMS.md) | English | Terms of Service — license, restrictions, advertising, saved games, warranty disclaimer, liability and governing law. |
+| [TERMS.pt-BR.md](TERMS.pt-BR.md) | Português (Brasil) | Termos de Serviço — Portuguese translation of the document above. |
+| [TERMS.es.md](TERMS.es.md) | Español | Términos de Servicio — Spanish translation of the document above. |
 
 ### Privacy policy summary
 
@@ -46,5 +49,7 @@ itself.
 - The "last updated" date sits at the top of each document and must be updated
   on every change.
 - To do: replace `CONTACT_EMAIL_HERE` with the real contact e-mail in
-  `PRIVACY.md` (and the placeholders in `PRIVACY.pt-BR.md` and
-  `PRIVACY.es.md`).
+  `PRIVACY.md` and `TERMS.md` (and the placeholders in the `pt-BR` and `es`
+  versions).
+- To do: replace `JURISDICTION_HERE` in `TERMS.md` with the governing
+  jurisdiction (and `JURISDICAO_AQUI` / `JURISDICCION_AQUI` in the translations).
