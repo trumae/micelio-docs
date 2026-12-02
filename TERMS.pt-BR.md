@@ -78,11 +78,4 @@ alterar estes termos; a nova versão será publicada neste mesmo endereço, com
 nova data no topo. Continuar usando o jogo após uma alteração significa que você
 aceita os novos termos.
 
-## Lei aplicável
 
-Estes termos são regidos pelas leis de **JURISDICAO_AQUI**, sem prejuízo dos
-direitos obrigatórios de proteção ao consumidor que você tenha onde mora.
-
-## Contato
-
-Dúvidas sobre estes termos: **CONTATO_AQUI**

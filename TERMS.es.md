@@ -81,12 +81,4 @@ modificar estos términos; la nueva versión se publicará en esta misma
 dirección, con una nueva fecha al principio. Seguir usando el juego tras un
 cambio significa que aceptas los nuevos términos.
 
-## Ley aplicable
 
-Estos términos se rigen por las leyes de **JURISDICCION_AQUI**, sin perjuicio de
-los derechos obligatorios de protección del consumidor que tengas en tu lugar de
-residencia.
-
-## Contacto
-
-Preguntas sobre estos términos: **CONTACTO_AQUI**

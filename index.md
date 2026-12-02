@@ -48,8 +48,3 @@ itself.
   sync when editing.
 - The "last updated" date sits at the top of each document and must be updated
   on every change.
-- To do: replace `CONTACT_EMAIL_HERE` with the real contact e-mail in
-  `PRIVACY.md` and `TERMS.md` (and the placeholders in the `pt-BR` and `es`
-  versions).
-- To do: replace `JURISDICTION_HERE` in `TERMS.md` with the governing
-  jurisdiction (and `JURISDICAO_AQUI` / `JURISDICCION_AQUI` in the translations).

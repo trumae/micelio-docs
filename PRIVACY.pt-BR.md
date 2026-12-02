@@ -64,6 +64,3 @@ solicitado e o jogo permanece totalmente jogável.
 Se esta política mudar, a nova versão será publicada neste mesmo endereço, com
 nova data no topo.
 
-## Contato
-
-Dúvidas sobre esta política: **CONTATO_AQUI**

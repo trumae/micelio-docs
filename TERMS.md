@@ -76,11 +76,3 @@ We may update or discontinue the game at any time. We may also change these
 terms; the new version is published at this same address with a new date at the
 top. Continuing to use the game after a change means you accept the new terms.
 
-## Governing law
-
-These terms are governed by the laws of **JURISDICTION_HERE**, without
-affecting any mandatory consumer protection rights you have where you live.
-
-## Contact
-
-Questions about these terms: **CONTACT_EMAIL_HERE**

@@ -65,6 +65,3 @@ se solicita ningún anuncio y el juego es totalmente jugable.
 Si esta política cambia, la nueva versión se publicará en esta misma dirección,
 con una nueva fecha al principio.
 
-## Contacto
-
-Preguntas sobre esta política: **CONTACTO_AQUI**

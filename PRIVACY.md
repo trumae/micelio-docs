@@ -62,6 +62,3 @@ requested and the game is fully playable.
 If this policy changes, the new version is published at this same address with a
 new date at the top.
 
-## Contact
-
-Questions about this policy: **CONTACT_EMAIL_HERE**
