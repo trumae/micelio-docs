@@ -15,7 +15,7 @@ itself.
 - **Platform:** Android
 - **Model:** free, ad-supported (Google AdMob: banner and optional rewarded video)
 - **Data:** no accounts, no login, no server of its own; saves and settings stay on the device only
-- **Documentation languages:** English and Portuguese (Brazil)
+- **Documentation languages:** English and Portuguese (Brazil) and Spanish
 
 ## Documents
 
@@ -23,6 +23,7 @@ itself.
 |----------|----------|-------------|
 | [PRIVACY.md](PRIVACY.md) | English | Privacy Policy — what the game collects (nothing of its own), AdMob usage, consent in the EEA/UK/Switzerland (UMP), children and permissions. |
 | [PRIVACY.pt-BR.md](PRIVACY.pt-BR.md) | Português (Brasil) | Política de Privacidade — Portuguese translation of the document above. |
+| [PRIVACY.es.md](PRIVACY.es.md) | Español | Política de Privacidad — Spanish translation of the document above. |
 
 ### Privacy policy summary
 
@@ -39,9 +40,11 @@ itself.
 
 ## Conventions
 
-- Each document has an English version (`NAME.md`) and a Portuguese version
-  (`NAME.pt-BR.md`); keep both in sync when editing.
+- Each document has an English version (`NAME.md`), a Portuguese version
+  (`NAME.pt-BR.md`) and a Spanish version (`NAME.es.md`); keep all of them in
+  sync when editing.
 - The "last updated" date sits at the top of each document and must be updated
   on every change.
 - To do: replace `CONTACT_EMAIL_HERE` with the real contact e-mail in
-  `PRIVACY.md` (and its equivalent in `PRIVACY.pt-BR.md`).
+  `PRIVACY.md` (and the placeholders in `PRIVACY.pt-BR.md` and
+  `PRIVACY.es.md`).
